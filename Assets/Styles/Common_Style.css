@@ -55,14 +55,15 @@ header{
     outline: none;
     border: none;
     background: transparent;
+    width: 30vw;
 }
 
 .SEO button{
-    width: 2.7em;
-    height: 2.6em;
+    width: 2.5vw;
+    height: 5vh;
     outline: none;
     border: 2px solid rgba(11, 15, 6);
-    border-radius: 50%;
+    border-radius: 3vb;
     background: transparent;
     background-color: rgb(93, 124, 60);
 }
@@ -72,8 +73,9 @@ header{
 }
 
 #Lupita {
-    width: 1em;
-    height: 1em;
+    width: 3vw;
+    height: 3vh;
+    padding-right: 10px;
 }
 
 .Navbar {
@@ -136,6 +138,17 @@ header{
 
 .Menu-item:hover {
     background-color:  rgb(0, 0, 0, 0.4)
+}
+
+.Caja-footer {
+    display: flex;
+    justify-content: space-between;
+    background-color: rgb(33, 51, 11);
+    height: 38vh;
+    border-top: solid 2px rgba(27, 49, 3, 0.863);
+    border-top-left-radius: 2em;
+    border-top-right-radius: 2em;
+    box-shadow: inset 1em 1.5em 2.2em rgba(0, 0, 0, 0.25), inset -1em -1.5em 2.2em rgba(0, 0, 0, 0.25);
 }
 
 @media (max-width: 768px) {
