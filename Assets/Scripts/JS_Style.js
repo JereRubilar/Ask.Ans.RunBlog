@@ -37,3 +37,15 @@ const draw = () => {
 };
 
 setInterval (draw, 60);
+
+
+const botonAbrir = document.getElementById('Open-menu');
+const sidenav = document.getElementById('Sidenav');
+const botonCerrar = document.getElementById('Close-menu');
+
+function Togglemenu() {
+	sidenav.classList.toggle('active');
+}
+
+botonAbrir.onclick = Togglemenu;
+botonCerrar.onclick = Togglemenu;
