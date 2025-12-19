@@ -23,19 +23,23 @@ header{
     display: flex;
     justify-content: space-between;
     background-color: rgb(65, 100, 28, 0.8);
-    height: 18vh;
     box-shadow: inset 1em 1.5em 2.2em rgba(0, 0, 0, 0.25), inset -1em -1.5em 2.2em rgba(0, 0, 0, 0.25);
 }
 
 .Logo-header {
     padding: 1.2em;
+    font-size: 1.2em;
+    font-family: 'Press_Start';
 }
 
 .Logo-header a {
     text-decoration: none;
-    color: #0b0f06;
-    font-size: 1.6em;
-    font-weight: 800;
+    color: #8BAE66;
+    font-family: inherit;
+}
+
+.Logo-header img{
+    margin-right: 5px;
 }
 
 .SEO {
@@ -135,13 +139,8 @@ header{
     outline: none;
     background: transparent;
     cursor: pointer;
-    border-radius: 2vb;
     background: transparent;
-    transition: background-color 0.6s ease;
-}
-
-#Close-menu:hover {
-    background-color: #8BAE66;
+    margin-top: 5px;
 }
 
 #Login {
@@ -185,15 +184,85 @@ header{
     background-color:  rgb(0, 0, 0, 0.4)
 }
 
+main{
+    display: grid;
+}
+
+.Caja-HT {
+    width: 70vw;
+    height: 35vh;
+    background-color: antiquewhite;
+}
+
+.Caja-main {
+    width: 70vw;
+    height: 70vh;
+    background-color: blue;
+}
+
+.Sidebar {
+    width: 70vw;
+    height: 70vh;
+    background-color: red;
+}
+
 .Caja-footer {
     display: flex;
     justify-content: space-between;
     background-color: rgb(33, 51, 11);
-    height: 38vh;
     border-top: solid 2px rgba(27, 49, 3, 0.863);
     border-top-left-radius: 2em;
     border-top-right-radius: 2em;
     box-shadow: inset 1em 1.5em 2.2em rgba(0, 0, 0, 0.25), inset -1em -1.5em 2.2em rgba(0, 0, 0, 0.25);
+}
+
+.Links-ext {
+    display: flex;
+    flex-direction: column;
+    width: 33.3%;
+    padding: 2em;
+    gap: 10px;
+    font-size: 1.1em;
+}
+
+.Links-ext h3{
+    font-size: 1.2em;
+    font-family: 'Press_Start';
+}
+
+.Links-ext ul{
+    display: inherit;
+    flex-direction: inherit;
+    gap: inherit;
+}
+
+.Links-ext a{
+    text-decoration: none;
+    color: inherit;
+}
+
+.Links-ext a:hover {
+    color: #0b0f06;
+}
+
+.Redes-sociales {
+    display: flex;
+    flex-direction: column;
+    width: 33.3%;
+    padding: 2em;
+    gap: 20px;
+    font-size: 1.1em;
+}
+
+.Redes-sociales h3 {
+    font-size: 1.2em;
+    font-family: 'Press_Start';
+    width: auto;
+}
+
+.Logos-RS {
+    display: inherit;
+    gap: 2.4em;
 }
 
 @media (max-width: 768px) {
