@@ -15,7 +15,7 @@ body {
 #MatrixBG {
     position: absolute;
     width: 100%;
-    height: 100%;
+    height: 100vmax;
     z-index: -1;
 }
 
@@ -24,6 +24,7 @@ header{
     justify-content: space-between;
     background-color: rgb(65, 100, 28, 0.8);
     box-shadow: inset 1em 1.5em 2.2em rgba(0, 0, 0, 0.25), inset -1em -1.5em 2.2em rgba(0, 0, 0, 0.25);
+    margin-bottom: 1.5em;
 }
 
 .Logo-header {
@@ -184,31 +185,10 @@ header{
     background-color:  rgb(0, 0, 0, 0.4)
 }
 
-main{
-    display: grid;
-}
-
-.Caja-HT {
-    width: 70vw;
-    height: 35vh;
-    background-color: antiquewhite;
-}
-
-.Caja-main {
-    width: 70vw;
-    height: 70vh;
-    background-color: blue;
-}
-
-.Sidebar {
-    width: 70vw;
-    height: 70vh;
-    background-color: red;
-}
-
 .Caja-footer {
     display: flex;
     justify-content: space-between;
+    margin-top: 1.5em;
     background-color: rgb(33, 51, 11);
     border-top: solid 2px rgba(27, 49, 3, 0.863);
     border-top-left-radius: 2em;
@@ -260,15 +240,14 @@ main{
     width: auto;
 }
 
+.Redes-sociales a:hover {
+    transform: scale(1.2);
+    transition: transform 0.3s ease;
+}
+
 .Logos-RS {
     display: inherit;
     gap: 2.4em;
-}
-
-@media (max-width: 768px) {
-    .Navbar {
-        width: 80vw;
-    }
 }
 
 @font-face {
