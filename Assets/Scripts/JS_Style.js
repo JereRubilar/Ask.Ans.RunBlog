@@ -43,9 +43,9 @@ const botonAbrir = document.getElementById('Open-menu');
 const sidenav = document.getElementById('Sidenav');
 const botonCerrar = document.getElementById('Close-menu');
 
-function Togglemenu() {
+function toggleMenu() {
 	sidenav.classList.toggle('active');
 }
 
-botonAbrir.onclick = Togglemenu;
-botonCerrar.onclick = Togglemenu;
+botonAbrir.onclick = toggleMenu;
+botonCerrar.onclick = toggleMenu;

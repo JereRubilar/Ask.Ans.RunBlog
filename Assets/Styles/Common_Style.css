@@ -15,7 +15,7 @@ body {
 #MatrixBG {
     position: absolute;
     width: 100%;
-    height: 100vmax;
+    height: 100rem;
     z-index: -1;
 }
 
@@ -142,6 +142,11 @@ header{
     cursor: pointer;
     background: transparent;
     margin-top: 5px;
+    transition: transform 0.2s ease;
+}
+
+#Close-menu:hover {
+    transform: scale(1.1);
 }
 
 #Login {

@@ -1,0 +1,207 @@
+main{
+    display: flex;
+    flex-direction: column;
+}
+
+.Caja-login{
+    display: flex;
+    width: auto;
+    height: auto;
+    gap: 8em;
+    border-radius: 1.5em;
+    margin: 0 10px 0 10px;
+    padding: 1.6em;
+    background-color:rgb(50, 77, 21);
+    box-shadow: inset 1em 1.5em 2.2em rgba(0, 0, 0, 0.25), inset -1em -1.5em 2.2em rgba(0, 0, 0, 0.25);
+}
+
+.intro {
+    display: inherit;
+    flex-direction: column;
+    text-align: center;
+    justify-content: center;
+    width: 45%;
+    height: auto;
+    margin: 3em 0 3em 0;
+    gap: 1.2em;
+    font-weight: 500;
+    font-size: 1.1em;
+    
+}
+
+.intro h2 {
+    font-size: 1em;
+    font-family: 'Press_Start';
+}
+
+.intro p {
+    font-size: 1.2em;
+}
+
+.intro ul {
+    display: inherit;
+    flex-direction: column;
+    gap: 0.8em;
+}
+
+#BeginSignup {
+    cursor: pointer;
+    outline: none;
+    border: none;
+    background: transparent;
+    text-decoration: underline;
+    color: inherit;
+    font: inherit;
+    transition: 0.2s ease;
+}
+
+#BeginSignup:hover {
+    color: #0b0f06 ;
+}
+
+.Form-login{
+    display: inherit;
+    flex-direction: column;
+    text-align: center;
+    justify-content: center;
+    width: 45%;
+    height: auto;
+    padding: 4em;
+    font-weight: 500;
+    font-size: 1.2em;
+    background: rgb(38, 58, 16);
+    box-shadow: 0px 4px 12px 0px rgba(0, 0, 0, 0.2);
+    border-radius: 8px;
+}
+
+.Form-login h2 {
+    font-size: 1em;
+    font-family: 'Press_Start';
+}
+
+.Form-login form{
+    display: inherit;
+    flex-direction: column;
+    align-items: center;
+    margin: 3em 0 3em 0;
+    gap: 1em;
+}
+
+.Campos {
+    width: 25em;
+    height: 1.8em;
+    cursor: pointer;
+    outline: 0.2em solid #0b0f06;
+    border: none;
+    padding: 1em;
+    border-radius: 1em;
+    background: rgb(118, 158, 76);
+    transition: background-color 0.6s ease;
+}
+
+.Campos:hover{
+    background-color: rgb(93, 124, 60);
+}
+
+#LoginBtn {
+    cursor: pointer;
+    outline: 0.2em solid #0b0f06;
+    border: none;
+    border-radius: 1em;
+    width: 14em;
+    height: 3em;
+    margin: 3em 0 3em 0;
+    background: rgb(118, 158, 76);
+    transition: 0.2s ease;
+}
+
+#LoginBtn:hover {
+    background: rgb(93, 124, 60);
+}
+
+#RecoverPsw {
+    color: #0b0f06;
+    transition: 0.2s ease;
+}
+
+#RecoverPsw:hover {
+    color: #8BAE66;
+}
+
+#Popup {
+    background-color: rgba(0, 0, 0, 0.5);
+    opacity: 0;
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    z-index: -999;
+    transition: all 0.3s ease-in-out;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#Popup.active {
+    opacity: 1;
+    z-index: 999;
+}
+
+.Caja-signup{
+    background: rgb(38, 58, 16);
+    padding: 2em;
+    border-radius: 8px;
+    box-shadow: 0px 10px 30px rgba(0, 0, 0, 0.5);
+    width: 90%;
+    max-width: 500px;
+    position: relative;
+}
+
+#Close-signup{
+    position: absolute;
+    top: 15px;
+    right: 15px;
+    border: none;
+    background: transparent;
+    cursor: pointer;
+    padding: 5px;
+    transition: transform 0.2s ease;
+}
+
+#Close-signup:hover {
+    transform: scale(1.1);
+}
+
+.SignupForm {
+    text-align: center;
+}
+
+.SignupForm h2 {
+    font-size: 1em;
+    font-family: 'Press_Start';
+    margin-bottom: 2em;
+}
+
+.SignupForm form{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+}
+
+#SignupBtn {
+    cursor: pointer;
+    outline: 0.2em solid #0b0f06;
+    border: none;
+    border-radius: 1em;
+    width: 14em;
+    height: 3em;
+    margin: 3em 0 3em 0;
+    background: rgb(118, 158, 76);
+    transition: 0.2s ease;
+}
+
+#SignupBtn:hover {
+    background: rgb(93, 124, 60);
+}
