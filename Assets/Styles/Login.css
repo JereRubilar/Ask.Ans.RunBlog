@@ -87,22 +87,6 @@ main{
     gap: 1em;
 }
 
-.Campos {
-    width: 25em;
-    height: 1.8em;
-    cursor: pointer;
-    outline: 0.2em solid #0b0f06;
-    border: none;
-    padding: 1em;
-    border-radius: 1em;
-    background: rgb(118, 158, 76);
-    transition: background-color 0.6s ease;
-}
-
-.Campos:hover{
-    background-color: rgb(93, 124, 60);
-}
-
 #LoginBtn {
     cursor: pointer;
     outline: 0.2em solid #0b0f06;
@@ -155,7 +139,9 @@ main{
     box-shadow: 0px 10px 30px rgba(0, 0, 0, 0.5);
     width: 90%;
     max-width: 500px;
+    height: 85%;
     position: relative;
+    overflow: scroll;
 }
 
 #Close-signup{
@@ -188,6 +174,79 @@ main{
     flex-direction: column;
     align-items: center;
     gap: 15px;
+    padding: 30px 40px;	
+}
+
+.form-control {
+	position: relative;
+}
+
+.form-control label {
+	display: inline-block;
+	margin-bottom: 20px;
+}
+
+.form-control input {
+	display: block;
+	font-family: inherit;
+	font-size: 14px;
+    width: 25em;
+    height: 2.8em;
+    cursor: pointer;
+    outline: 0.2em solid #0b0f06;
+    border: none;
+    margin-bottom: 1em;
+    padding: 1em;
+    border-radius: 1em;
+    background: rgb(118, 158, 76);
+    transition: background-color 0.6s ease;
+}
+
+.form-control input:hover{
+    background-color: rgb(93, 124, 60);
+}
+
+.form-control input:focus {
+	outline: 0.2em solid #1e2418;
+}
+
+.form-control.success input {
+	outline: 0.2em solid #2ecc71;
+}
+
+.form-control.error input {
+	outline: 0.2em solid #e74c3c;
+}
+
+.form-control img {
+    width: 0.8em;
+    height: 0.8em;
+    visibility: hidden;
+	position: absolute;
+	top: 47px;
+	right: 10px;
+}
+
+.form-control.success img.valido {
+	color: #2ecc71;
+	visibility: visible;
+}
+
+.form-control.error img.exclamacion {
+	color: #e74c3c;
+	visibility: visible;
+}
+
+.form-control small {
+	color: #e74c3c;
+	position: absolute;
+	bottom: 8;
+	left: 0;
+	visibility: hidden;
+}
+
+.form-control.error small {
+	visibility: visible;
 }
 
 #SignupBtn {
